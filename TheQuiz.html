@@ -4,19 +4,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" 
     href="Style.css">
+    
     <title>The Quiz</title>
 </head>
 <body>
-  <h1>ITS QUIZING TIME</h1>
-  <h2>GET ABOVE #### TO WIN</h2>
+  
+    <h1>ITS QUIZING TIME</h1>
+  <h2>THERES.. SOME GAMING RELATED QUESTIONS</h2>
+    <hr>
+    <script src="script.js"></script>
+    <div id="question"></div>
+    <div id="options"></div>
     <form id="Quiz" name="Quiz">
 
 <fieldset class="TV">
-<legend>What, is 4 x 6 ?</legend>
-    <input type="radio" name="Question1" value="6"> 6 
-    <input type="radio" name="Question1" value="10"> 10
-    <input type="radio" name="Question1" value="24"> 24 
-    <input type="radio" name="Question1" value="436"> 436
+<legend>You have to kill mom's Heart how many times?</legend>
+    <input type="radio" name="Question1" value="6"> 6
+    <input type="radio" name="Question1" value="9"> 9
+    <input type="radio" name="Question1" value="11"> 11
+    <input type="radio" name="Question1" value="1"> 1
 </fieldset>
     <hr>
 
@@ -25,33 +31,33 @@
     <input type="radio" name="Question2" value=" X.M.W"> X.M.W
     <input type="radio" name="Question2" value="Helicoptor"> Helicoptor
     <input type="radio" name="Question2" value="Sheild Tower"> Shield Tower 
-    <input type="radio" name="Question2" value="All of the above"> All of the above, 100,000 shield and a [%^#*!] you
+    <input type="radio" name="Question2" value="All of the above"> All of the above, 100,000 shield and your hopes and dreams
 </fieldset> 
 
 <hr>
 <fieldset class="TV">
-<legend>"You slumber a cucumber"</legend>
-    <input type="radio" name="Question3" value="what"> what?<br>
-    <input type="radio" name="Question3" value="The hell you just said to me?"> The hell you just said to me?<br>
-    <input type="radio" name="Question3" value="hy is this one vetical?"> Why is this one vetical?<br>
-    <input type="radio" name="Question3" value="who"> I dont sleep with with cucumbers!<br>
+<legend>Snow Leopards have what colored eyes when there cubs?</legend>
+    <input type="radio" name="Question3" value="Green"> Green
+    <input type="radio" name="Question3" value="Black"> Black
+    <input type="radio" name="Question3" value="light-gray">light-gray
+    <input type="radio" name="Question3" value="Blue">Blue
 </fieldset>
 <hr>
 
 
 <fieldset class="TV">
-<legend>Do you ever wonder why were here</legend>
-    <input type="radio" name="Question4" value="No"> No
-    <input type="radio" name="Question4" value="I'm not doing the stupid refercence"> I'm not doing the stupid refercence
-    <input type="radio" name="Question4" value="It's one of life greatest mysteries"> It's one of life greatest mysteries
-    <input type="radio" name="Question4" value="I'm worndering why I'm siting on a chair in a box room "> I'm worndering why I'm siting on a chair in a box room
+<legend>X Ordinal's highest resistances is...</legend>
+    <input type="radio" name="Question4" value="Golden"> Golden
+    <input type="radio" name="Question4" value="explosion"> Explosion
+    <input type="radio" name="Question4" value="Plasma"> Plasma
+    <input type="radio" name="Question4" value="Laser"> Its not a real enemy
 </fieldset>
 <hr>
 
 <fieldset class="TV">
-<legend>What is this guy's name I forgot</legend>
+<legend>What is this guy's name I forgot.</legend>
 <br>
-<img src="https://finlandnaturally.com/wp-content/uploads/2016/11/jyrava-3.jpg" width="400" height="300">
+<img src="WHOISTHIS.png" width="250" height="300">
 <br>
     <input type="radio" name="Question5" value="Samas"> Samas 
     <input type="radio" name="Question5" value="Master Cheif"> Master Cheif
@@ -59,26 +65,65 @@
     <input type="radio" name="Question5" value="Lanser Deltarune"> Lanser Deltarune
 </fieldset>
 <hr>
+
 <fieldset class="TV">
-<legend>Is the Bfg-50 a [#!@^$*]!!!!!11! gun?</legend>
-    <input type="radio" name="Question6" value="No (The worst possable option)"> No (The worst possable option)
-    <input type="radio" name="Question6" value="Yes (obvious Answer)"> Yes (obvious Answer)
-    <input type="radio" name="Question6" value="I dont play Phantom Forces"> I dont play Phantom Forces
-    <input type="radio" name="Question6" value="The gun form DOOM?"> The gun form DOOM?
-</fieldset>
-<hr>
-<fieldset class="TV">
-<legend>Question?</legend>
-    <input type="radio" name="Question7" value="Answer"> Answer
-    <input type="radio" name="Question7" value="What's YOUR qestion?"> What's YOUR qestion?
-    <input type="radio" name="Question7" value="Wrong"> Wrong
-    <input type="radio" name="Question7" value="Only Answer and this one"> Only "Answer" and this one
+<legend>Last Neaf Elite Blaster was?</legend>
+    <input type="radio" name="Question6" value="Rhino-Fire"> Rhino-Fire
+    <input type="radio" name="Question6" value="Quebec"> Demolisher 2-In-1
+    <input type="radio" name="Question6" value="ShellStrike DS-6"> ShellStrike DS-6
+    <input type="radio" name="Question6" value="FalconFire"> FalconFire 
 </fieldset>
 <hr>
 
-<input type="button" id="button" value="All Done?" onclick="check()">
 
+<fieldset class="TV">
+<legend>What is the First Zen enemy you see in Half-Life?</legend>
+    <input type="radio" name="Question7" value="Headcrab"> Headcrab
+    <input type="radio" name="Question7" value="Vortigaunt"> Vortigaunt
+    <input type="radio" name="Question7" value="Barnacle"> Barnacle
+    <input type="radio" name="Question7" value="Bullsquid"> Bullsquid
+</fieldset>
+<hr>
+
+<fieldset class="TV">
+<legend>How many towers are in BTD6? (not conting Heros)</legend>
+    <input type="radio" name="Question8" value="25"> 25
+    <input type="radio" name="Question8" value="32"> 32
+    <input type="radio" name="Question8" value="21"> 21
+    <input type="radio" name="Question8" value="27"> 27
+</fieldset>
+<hr>
+
+<fieldset class="TV">
+<legend>Canada largest province is...</legend>
+    <input type="radio" name="Question9" value="Ontario"> Ontario
+    <input type="radio" name="Question9" value="Quebec"> Quebec
+    <input type="radio" name="Question9" value="Saskatchewan"> Saskatchewan
+    <input type="radio" name="Question9" value="Alberta"> Alberta
+</fieldset>
+<hr>
+
+<fieldset class="TV">
+<legend>The Final boss in Metroid: Zero Mission is...</legend>
+    <input type="radio" name="Question10" value="Ridley"> Ridley
+    <input type="radio" name="Question10" value="Mother Brain"> Mother Brain
+    <input type="radio" name="Question10" value="Omega Metroid"> Omega Metroid
+    <input type="radio" name="Question10" value="Mecha Ridley"> Mecha Ridley 
+</fieldset>
+<hr>
+
+<fieldset class="TV">
+<legend>"You slumber a cucumber."</legend>
+    <input type="radio" name="Question11" value="what"> what?<br>
+    <input type="radio" name="Question11" value="The hell you just said to me?"> The hell you just said to me?<br>
+    <input type="radio" name="Question11" value="Why is the last one vetical?"> Why is the last one vetical?<br>
+    <input type="radio" name="Question11" value="sleep"> I dont sleep with with cucumbers!<br>
+</fieldset>
+<br>
+
+<input type="button" id="button" value="ALL DONE?" onclick="check()">
 </form>
+
 <p id="text"></p>
 </body>
 </html>
