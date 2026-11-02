@@ -1,62 +1,29 @@
-function check(){
-    var qno1 = document.Quiz.Question1.value;
-    var qno2 = document.Quiz.Question2.value;
-    var qno3 = document.Quiz.Question3.value;
-    var qno4 = document.Quiz.Question4.value;
-    var qno5 = document.Quiz.Question5.value;
-    var qno6 = document.Quiz.Question6.value;
-    var qno7 = document.Quiz.Question7.value;
-    var qno8 = document.Quiz.Question8.value;
-    var qno9 = document.Quiz.Question9.value;
-    var qno10 = document.Quiz.Question10.value;
-    var qno11 = document.Quiz.Question11.value;
+const answers = {
+    Question1: "11",
+    Question2: "All of the above",
+    Question3: "Blue",
+    Question4: "Golden",
+    Question5: "Samas",
+    Question6: "FalconFire",
+    Question7: "Vortigaunt",
+    Question8: "25",
+    Question9: "Quebec",
+    Question10: "Mecha Ridley",
+    Question11: "sleep"
+};
 
-        if (qno1 === "11") {
-            correct++;
-        }
-          
-        if (qno2 === "All of the above") {
-            correct++;
-        }
-         
-        if (qno3 === "Blue") {
-            correct++;
-        }
-          
-        if (qno4 === "Golden") {
-            correct++;
-        }
-         
-        if (qno5 === "Samas") {
-            correct++;
-        }
-          
-        if (qno6 === "FalconFire") {
-            correct++;
-        }
+function check() {
+    const form = document.forms.namedItem("Quiz");
+    const result = document.getElementById("text");
 
-        if (qno7 === "Vortigaunt") {
-            correct++;
-        }
-         
-        if (qno8 === "25") {
-            correct++;
-        }
-          
-        if (qno9 === "Quebec") {
-            correct++;
-        }
-         
-        if (qno10 === "Mecha Ridley") {
-            correct++;
-        }
-          
-        if (qno11 === "sleep") {
-            correct++;
-        }
-    
-        document.getElementById("text").innerHTML = correct;
+    if (!form || !result) {
+        throw new Error("You know you HAVE TO answer the questions, right?");
+    }
+
+    const responses = new FormData(form);
+    const correct = Object.entries(answers).reduce((score, [question, answer]) => {
+        return score + (responses.get(question) === answer ? 1 : 0);
+    }, 0);
+
+    result.textContent = `All right you got... ${correct} out-a ${Object.keys(answers).length} thats like uhhh...how I.. expeted yeah, expeted.`;
 }
-
-
-
