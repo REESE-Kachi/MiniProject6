@@ -77,3 +77,14 @@ img {
     border-width: 4px;
     border-color: #d7edff;
 }
+
+#text {
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:  rgb(41, 41, 41);
+    border-style: solid;
+    border-radius: 8px;
+    border-color: #d7edff;
+    border-width: 4px;
+    background-color: #6c76ff;
+}
